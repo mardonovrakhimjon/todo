@@ -1,0 +1,32 @@
+{
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Uyqudan tushish",
+            "tavsif": "ertalab 5:15 da uyqudan tushish.",
+            "holati": true,
+            "user_id": 1
+        },
+        {
+            "id": 2,
+            "title": "Dars tayyorlash",
+            "tavsif": "ertalab 5:30 dan 7:30 gacha dars tayyotlash",
+            "holati": true,
+            "user_id": 1
+        }
+    ],
+    "joriy_id": 4,
+    "users": [
+        {
+            "id": 1,
+            "user_ismi": "ali",
+            "kodi": "1234"
+        },
+        {
+            "id": 1,
+            "user_ismi": "xan",
+            "kodi": "12qw"
+        }
+    ],
+    "joriy_user_id": 2
+}
